@@ -1,0 +1,125 @@
+/* =========================================================
+   CUSTOM STYLESHEET FOR HEALTHGUARD AUDIT SYSTEM
+   ========================================================= */
+
+/* Root variables defining a premium, medical-secure color system */
+:root {
+    --primary-color: #1e3c72;
+    --primary-hover: #2a5298;
+    --secondary-color: #495057;
+    --accent-color: #0d6efd;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --bg-light: #f8f9fa;
+    --card-border-radius: 12px;
+}
+
+/* Global resets and typography settings */
+body, html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-light);
+    color: #212529;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Custom layout scrollbars */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Sidebar Specific Styles */
+.sidebar-wrapper {
+    min-height: calc(100vh - 56px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+.sidebar-wrapper .nav-link {
+    border-radius: 8px;
+    margin-bottom: 5px;
+    padding-left: 15px;
+    transition: all 0.2s ease;
+}
+.sidebar-wrapper .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    transform: translateX(4px);
+}
+.sidebar-wrapper .nav-link.active {
+    background-color: var(--primary-color) !important;
+}
+
+/* Card Improvements */
+.card {
+    border: none;
+    border-radius: var(--card-border-radius);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+.dashboard-card {
+    border: none;
+    border-radius: var(--card-border-radius);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Tabular Improvements */
+.table-responsive {
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: var(--card-border-radius);
+    background-color: #ffffff;
+}
+.table thead th {
+    background-color: #212529;
+    color: #ffffff;
+    font-weight: 600;
+    border: none;
+}
+.table tbody td {
+    padding: 1rem 0.75rem;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Custom alert styling */
+.alert {
+    border: none;
+    border-radius: 8px;
+}
+
+/* Buttons Hover Transitions */
+.btn {
+    font-weight: 500;
+    padding: 0.5rem 1.25rem;
+    transition: all 0.2s ease-in-out;
+}
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.btn-primary:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+/* Background utilities */
+.bg-light-blue {
+    background-color: rgba(30, 60, 114, 0.08);
+    color: var(--primary-color);
+}
+.text-xxs {
+    font-size: 0.65rem;
+}

@@ -1,0 +1,14 @@
+# Compiled class files
+build/
+bin/
+
+# Metadata directory
+.metadata/
+
+# Servers config
+Servers/
+
+# OS-specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
